@@ -1,0 +1,6 @@
+{
+  "name": "Mossline — Measure the Living Planet",
+  "description": "Real-time ecosystem insights. Powered by science, blockchain, and transparent data.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
